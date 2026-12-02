@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there, I'm Lucas 👋
 
-<!--
-**lsolcher/lsolcher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend-focused Senior Fullstack Engineer at [**@digitalservicebund**](https://github.com/digitalservicebund), building modern digital public services across backend, cloud infrastructure, and frontend. By night, I prototype indie games, tinker with hardware, and explore machine learning.
 
-Here are some ideas to get you started:
+### 🛠️ What I'm up to
+- 🔭 **Day job:** **Backend-focused** Fullstack engineering & architecture — building **Java** services, data migrations, and **DevOps** / cloud infrastructure, alongside **Frontend** features.
+- 🎮 **Side projects:** Developing indie games in **Godot (GDScript)** and **TypeScript** — currently tinkering with procedural detective mystery *Night-Exchange*, bomb-defusal game *steady-hands*, and [*chess_idle*](https://github.com/lsolcher/chess_idle).
+- 🧠 **Machine Learning:** Interested in applied ML & NLP — wrote my Master's thesis on **Fake News Detection** (see [*mlFakeNewsDetection*](https://github.com/lsolcher/mlFakeNewsDetection)).
+- ⚡ **Hardware & Retro:** Built [*Wobbly*](https://github.com/lsolcher/wobbly), a 1D arcade game powered by **Arduino & C++**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Tech Stack
+**Languages:** Java • TypeScript • Python • GDScript • C++  
+**Backend & DevOps:** Cloud Infrastructure • CI/CD • Data Migrations • Git  
+**Frontend, Data & ML:** Vue.js • HTML/CSS • XML / XSD • Machine Learning / NLP
