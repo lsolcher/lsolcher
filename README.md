@@ -11,4 +11,4 @@ Backend-focused Senior Fullstack Engineer at [**@digitalservicebund**](https://g
 ### 🧰 Tech Stack
 **Languages:** Java • TypeScript • Python • GDScript • C++  
 **Backend & DevOps:** Cloud Infrastructure • CI/CD • Data Migrations • Git  
-**Frontend, Data & ML:** Vue.js • HTML/CSS • XML / XSD • Machine Learning / NLP
+**Frontend, Data & ML:** Vue.js • HTML/CSS • JSON • XML / XSD • Machine Learning / NLP
